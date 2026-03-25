@@ -13,18 +13,17 @@ export default function PhotoShowcase({ photos }: PhotoShowcaseProps) {
   const durationSec = Math.max(photos.length * 5, 22);
 
   return (
-    <section className="py-20 px-0 overflow-hidden">
+    <section className="py-20 px-0">
       <motion.h2
-        className="text-2xl md:text-3xl font-light text-center mb-12 md:mb-16 text-white/90 px-6"
-        initial={{ opacity: 0, y: 20 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true }}
-        transition={{ duration: 0.6 }}
+        className="relative z-20 text-2xl md:text-3xl font-light text-center mb-12 md:mb-16 text-white/90 px-6"
+        initial={{ opacity: 0, y: 16 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.55, delay: 0.15 }}
       >
         <span className="text-[#ff6ec7]">Memories</span> Collected
       </motion.h2>
 
-      <div className="relative w-full">
+      <div className="relative w-full overflow-x-hidden">
         {/* Edge fades */}
         <div
           className="pointer-events-none absolute inset-y-0 left-0 z-10 w-16 md:w-32"
